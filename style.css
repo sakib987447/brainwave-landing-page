@@ -1,0 +1,295 @@
+.btn-custom {
+    background-color: #473BF0;
+    color: #fff;
+}
+
+.btn-custom:hover {
+    background-color: #473BF0;
+    color: #fff;
+}
+
+.btn-custom {
+    background: #473BF0;
+    color: #fff;
+}
+
+.btn-custom:hover {
+    background: #473BF0;
+    color: #fff;
+}
+
+.hero-img {
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, .12);
+}
+
+h4 {
+    color: #161C2D;
+}
+
+p {
+    line-height: 30px;
+}
+
+.hero-img {
+    max-width: 100%;
+}
+
+.btn-primary {
+    background: #4F46FF;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #3d38d9;
+}
+
+h2 {
+    color: #1d2144;
+}
+
+.border-end {
+    border-color: #dcdcdc !important;
+}
+
+h2 {
+    color: #1d2144;
+}
+
+p {
+    line-height: 1.8;
+}
+
+.project-section {
+    padding: 80px 0;
+}
+
+.project-img {
+    max-width: 100%;
+}
+
+.step-circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #f2eeff;
+    color: #5a4bff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+.step-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #1d2144;
+    margin-bottom: 12px;
+}
+
+.step-desc {
+    font-size: 18px;
+    color: #6c757d;
+    line-height: 1.8;
+    max-width: 360px;
+    margin-bottom: 0;
+}
+
+.step-box {
+    align-items: flex-start;
+}
+
+.divider {
+    width: 1px;
+    height: 180px;
+    background: #e5e5e5;
+}
+
+section h3 {
+    color: #161C2D;
+}
+
+.pricing-section {
+    background: #191d2f;
+}
+
+.pricing-title {
+    font-size: 48px;
+}
+
+.pricing-subtitle {
+    max-width: 550px;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+.pricing-card {
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.pricing-badge {
+    background: #ece9ff;
+    color: #5a4bff;
+    padding: 8px 18px;
+    letter-spacing: 1px;
+}
+
+.price {
+    font-size: 60px;
+    font-weight: 700;
+    color: #1d2144;
+}
+
+.pricing-text {
+    color: #6c757d;
+    line-height: 1.8;
+    margin: 30px 0;
+}
+
+.btn-primary {
+    background: #4f46ff;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #3b35d6;
+}
+
+.faq-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #34d27c;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.faq-title {
+    color: #fff;
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.faq-text {
+    color: #aab0c2;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.faq-link {
+    color: #34d27c;
+    font-weight: 600;
+}
+
+.bottom-text {
+    color: #c9ced8;
+    font-size: 18px;
+}
+
+.bottom-link {
+    color: #34d27c;
+    font-weight: 600;
+}
+
+.cta-section {
+    padding: 90px 0;
+}
+
+.cta-title {
+    font-size: 48px;
+    font-weight: 700;
+    color: #1d2144;
+    margin-bottom: 20px;
+}
+
+.cta-text {
+    max-width: 520px;
+    font-size: 20px;
+    color: #6c757d;
+    line-height: 1.8;
+}
+
+.cta-btn-light {
+    background: #f3f1ff;
+    color: #4f46ff;
+    padding: 16px 35px;
+    font-weight: 600;
+    border: none;
+}
+
+.cta-btn-light:hover {
+    background: #e6e3ff;
+    color: #4f46ff;
+}
+
+.cta-btn-dark {
+    background: #4f46ff;
+    border: none;
+    padding: 16px 35px;
+    font-weight: 600;
+}
+
+.cta-btn-dark:hover {
+    background: #3d38d8;
+}
+
+.footer-section {
+    padding: 80px 0 0;
+    background: #fff;
+}
+
+.footer-logo {
+    font-size: 45px;
+    font-weight: 700;
+    color: #1d2144;
+}
+
+.footer-text {
+    color: #6c757d;
+    font-size: 18px;
+    line-height: 1.8;
+    max-width: 300px;
+}
+
+.footer-heading {
+    color: #6c757d;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+.footer-link {
+    display: block;
+    color: #1d2144;
+    text-decoration: none;
+    margin-bottom: 18px;
+    font-size: 20px;
+    transition: .3s;
+}
+
+.footer-link:hover {
+    color: #4f46ff;
+}
+
+.footer-icon {
+    color: #1d2144;
+    font-size: 22px;
+    text-decoration: none;
+}
+
+.footer-icon:hover {
+    color: #4f46ff;
+}
+
+.footer-line {
+    margin-top: 50px;
+    border: 2px solid #6c4cff;
+    opacity: 1;
+}
